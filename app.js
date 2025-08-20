@@ -112,3 +112,4 @@ document.addEventListener('DOMContentLoaded', () => {
     input.addEventListener('keypress', (e) => e.key === 'Enter' && agregarAmigo());
     input.focus();
 });
+// subir cambios ahoja
